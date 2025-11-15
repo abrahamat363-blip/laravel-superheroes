@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Superhero; // modelo correcto
+use App\Superhero;
 use Illuminate\Http\Request;
 
 class SuperheroController extends Controller
